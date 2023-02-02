@@ -1,10 +1,14 @@
 ## Dillon
 - Looking at prior work and the data set please provide information and Ideas for what model best fits this data set
 - (Some of the documentation is provided with the support of ChatGPT and should not be taken as fact)
-### (https://github.com/doguilmak/Predicting-Solar-Flares/blob/main/pred_solar_flare_class_ann.ipynb)
+
+
+[Project](https://github.com/doguilmak/Predicting-Solar-Flares/blob/main/pred_solar_flare_class_ann.ipynb)
 - First they split the data set into 80% training data and 20% test data using train_test_split()
 - Ran normalization of training data and test data using norm()
 - Created a neural network
+
+## Code Explanation
 This code defines a function called "create_model" which takes a single argument "input_len". The purpose of this function is to create a neural network model using the Keras API in Python.
 
 The first line of the function creates an "Input" layer for the model, with the shape of the input being (len(train.columns), ). This means that the input to the model has a shape equal to the number of columns in a data set called "train".
