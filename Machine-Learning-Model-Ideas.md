@@ -1,5 +1,6 @@
 ## Dillon
 - Looking at prior work and the data set please provide information and Ideas for what model best fits this data set
+- (Some of the documentation is provided with the support of ChatGPT and should not be taken as fact)
 ### (https://github.com/doguilmak/Predicting-Solar-Flares/blob/main/pred_solar_flare_class_ann.ipynb)
 - First they split the data set into 80% training data and 20% test data using train_test_split()
 - Ran normalization of training data and test data using norm()
