@@ -37,3 +37,10 @@ ReLU (Rectified Linear Unit): This activation function replaces all negative val
 Sigmoid: This activation function compresses the output from a neuron to the range between 0 and 1. It is defined as f(x) = 1 / (1 + exp(-x)).
 Tanh (Hyperbolic Tangent): This activation function compresses the output from a neuron to the range between -1 and 1. It is defined as f(x) = 2 / (1 + exp(-2x)) - 1.
 In the code, the activation functions are specified using the "activation" argument in the "Dense" function.
+
+
+## Trace
+- Reviewing https://github.com/Ahmad-Alaziz/Solar-Flare-Detection-AI
+- Added an additional column to the dataset, 'sumFlares', which is the total number of x, c, and m class flares in a row.
+
+Created a graph using PowerBI which maps the influence of the columns on the occurrences of the solar flares. This graph showed that a LargestSpot of 1 or 2 increases the likelihood of a solar flare. They also found that an 'activity' of 1 means that solar flares are much less likely to form. 
