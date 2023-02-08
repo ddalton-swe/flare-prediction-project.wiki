@@ -48,3 +48,12 @@ Created a graph using PowerBI which maps the influence of the columns on the occ
 The Keras model was chosen. 
 
 Multiple machine learning modules were used and their accuracies were compared. The one with the highest accuracy was saved. Approximately 10-30% of the data was converted into testing data.  
+
+# Other model ideas
+1. Support Vector Machines (SVM)
+2. Decision Tree
+3. Naive Bayes
+    - Very simple to implement
+    - Often outperforms most sophisticated models
+4. Linear Regression
+5. Logistic Regression 
