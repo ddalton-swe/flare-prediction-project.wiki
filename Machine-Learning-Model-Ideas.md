@@ -40,7 +40,7 @@ In the code, the activation functions are specified using the "activation" argum
 
 
 ## Trace
-- [Project] (https://github.com/Ahmad-Alaziz/Solar-Flare-Detection-AI)
+- [Project](https://github.com/Ahmad-Alaziz/Solar-Flare-Detection-AI)
 - Added an additional column to the dataset, 'sumFlares', which is the total number of x, c, and m class flares in a row.
 
 Created a graph using PowerBI which maps the influence of the columns on the occurrences of the solar flares. This graph showed that a LargestSpot of 1 or 2 increases the likelihood of a solar flare. They also found that an 'activity' of 1 means that solar flares are much less likely to form. 
