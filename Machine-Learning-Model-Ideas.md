@@ -59,7 +59,6 @@ Multiple machine learning modules were used and their accuracies were compared. 
 5. Logistic Regression 
 
 ## Dawson
-#Research
 My research on predictive analysis and correlation has yielded some interesting findings. First and foremost, it seems that regression is what we are looking for, and what is really one's best bet when trying to use a large dataset like this for any kind of prediction. 
 First, we must understand exactly what a correlation and correlation coefficient tell us. 
 
