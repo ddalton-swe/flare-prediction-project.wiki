@@ -59,3 +59,22 @@ Multiple machine learning modules were used and their accuracies were compared. 
 5. Logistic Regression 
 
 ## Dawson
+#Research
+My research on predictive analysis and correlation has yielded some interesting findings. First and foremost, it seems that regression is what we are looking for, and what is really one's best bet when trying to use a large dataset like this for any kind of prediction. 
+First, we must understand exactly what a correlation and correlation coefficient tell us. 
+
+A correlation coefficient is a descriptive statistic, this means that is summarizes data without really letting you infer anything. This is where _statistical significance_ comes into play. Using an inferential statistic like central tendency, distribution, and variability, you can then use what is called an "F test" or a "t test" to calculate the statistical significance of your data. Now what does it mean when something is statistically significant? It means simply that it is unlikely to happen solely by chance or random factors, which must mean that there are factors which effect if it will occur or not, in our case, if a solar flare will occur or not. 
+It is to be expected that there are factors at play the effect the outcome of things, but when doing formal analysis of a dataset, it is important to prove this as a fact. This will also help in determining exactly when variables effect our outcome. By running statistical significance testing on pairs of variables which ones actually effect the outcome. 
+
+With this in mind, we can use the correlations that we already have to do regression. There are a couple ways that you can go about doing this. A simple linear regression will allow us to see a fairly general prediction of outcomes. By this I mean, based on the correlation coefficient, the prediction will tell us where it trends. If the correlation is positive, then our prediction will be one that shows an increase in two variables and vice versa. You can go pretty in-depth with linear regression, so it is certainly something that should be considered when doing our predictive analysis. 
+There are also decision trees. Specifically in our case, I believe that a regression tree is the most useful tree. A regression tree predicts continuous values based on previous data. Essentially, it predicts what is likely to happen based on past events. Seeing as our data set is one entirely constructed from past events, I think this suits us perfectly. In essence, a regression tree utilizes linear regression itself, so it really all comes back to that. There are also classification trees. These trees determine is something has happened or not, giving very binary outcomes of yes or no. This tree can be used to great effect and from my understanding it, along with regression trees, makes up the backbone of machine learning analysis. So it is something to consider for sure. However, it could be redundant if used alongside statistical significance testing. They are two different tests, but from what it seems, they essentially give you the same data. Though classification trees are either a "yes" or "no" whereas a statistical significance is more of a "most likely". So in that sense it could be useful to do both, as they can be used to help further reinforce conclusions made by either.
+
+Another way to go about predictive analysis is to use Bayes' Theorem. As we know, this theory describes the probability of an event based on prior knowledge of conditions related to the event. Especially when it comes to Naive Bayesian theory, it would be fairly easy to use with our dataset. Like the trees, I believe doing this alongside significance testing would be a worthwhile endeavor, and lead to greater understanding of our dataset.
+
+In summary, going forward, it would be worthwhile to consider and use the following:
+- Linear Regression
+- Statistical Significance
+- Regression Tree
+- Classification Tree
+- Baye's Theorem
+Each of these methods use sample data to either predict outcomes or lead to deeper insights into variables which can aid in predicting outcomes. They also are all widely used in machine learning, and if that is the way we want to approach doing our predictive modeling, then these methods are where we should start.
